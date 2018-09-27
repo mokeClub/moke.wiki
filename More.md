@@ -15,10 +15,15 @@
 | 169 | Python3入门机器学习 经典算法与应用  | [链接](https://coding.imooc.com/class/169.html) |
 | 138 | 看的见的算法 7个经典应用诠释算法精髓 | [链接](https://coding.imooc.com/class/138.html) |
 
-暂时还没有的
-| 课程Id | 课程名称 | 源地址链接 |
-| :------: | :------: | :------: |
-| 260 | 专为程序员设计的线性代数课程  | [链接](https://coding.imooc.com/class/260.html) |
+
+
+
+
+
+* 暂时还没有的
+> 专为程序员设计的线性代数课程    [链接](https://coding.imooc.com/class/260.html) 
+
+
 
 # 移动端
 
