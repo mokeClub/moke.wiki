@@ -5,6 +5,5 @@
 # 新上好课
 
 
-
-
+[更多好课](https://github.com/mokeClub/moke/wiki/More)
 # 系列大课
